@@ -24,6 +24,11 @@ func main() {
 	var devices []Device
 	devices, handle = FindAllDevices()
 
+	// Export system snapshot to mcp folder
+	if err := ExportSystemSnapshot(devices, "mcp"); err != nil {
+		log.Printf("Warning: Failed to export system snapshot: %v\n", err)
+	}
+
 	if CLIMode {
 		var newItem *Device
 		for i := 0; i < len(devices); i++ {
