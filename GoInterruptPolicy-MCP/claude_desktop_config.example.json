@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gointerruptpolicy": {
+      "command": "C:\\Users\\Admin\\Desktop\\Dev\\GoInterruptPolicy-MCP\\GoInterruptPolicy-MCP.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
